@@ -1,0 +1,5 @@
+services:
+  demo:
+    image: nginx:alpine
+    ports:
+      - "${SERVER_PORT:-18080}:80"
